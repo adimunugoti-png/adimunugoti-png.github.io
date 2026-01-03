@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AromaGuard | Lead Product Designer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --glass-bg: rgba(255, 255, 255, 0.05);
+            --glass-border: rgba(255, 255, 255, 0.15);
+            --primary-blue: #007AFF; /* Apple-style Electric Blue */
+            --deep-navy: #040816;
+            --accent-cyan: #00F2FF;
+            --text-white: #FFFFFF;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: radial-gradient(circle at top right, #0a192f, #040816);
+            color: var(--text-white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Abstract Background Glows */
+        .glow {
+            position: fixed;
+            width: 400px;
+            height: 400px;
+            background: var(--primary-blue);
+            filter: blur(150px);
+            opacity: 0.2;
+            z-index: -1;
+        }
+
+        /* Navigation */
+        nav {
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--glass-border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo { font-weight: 800; font-size: 1.5rem; letter-spacing: -1px; }
+
+        /* Hero Section */
+        .hero {
+            padding: 120px 8% 60px 8%;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            font-weight: 800;
+            background: linear-gradient(to right, #fff, var(--primary-blue));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 20px;
+        }
+
+        /* Glass Cards */
+        .glass-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            padding: 40px;
+            margin-bottom: 40px;
+            transition: transform 0.3s ease;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary-blue);
+        }
+
+        .container { width: 85%; max-width: 1200px; margin: auto; }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        /* UI Image Styling */
+        .ui-preview-img {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            border: 1px solid var(--glass-border);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .label {
+            color: var(--accent-cyan);
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            font-weight: 700;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        h2 { font-size: 2.5rem; margin-bottom: 20px; }
+        h3 { font-size: 1.5rem; margin-bottom: 15px; color: var(--primary-blue); }
+
+        /* Logic Section */
+        .logic-visual {
+            background: rgba(0,0,0,0.3);
+            border-radius: 20px;
+            padding: 30px;
+            margin-top: 20px;
+            border: 1px dashed var(--primary-blue);
+        }
+
+        .btn-figma {
+            display: inline-block;
+            background: var(--primary-blue);
+            color: white;
+            padding: 16px 32px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            margin-top: 30px;
+            box-shadow: 0 10px 20px rgba(0, 122, 255, 0.3);
+            transition: 0.3s;
+        }
+        
+        .btn-figma:hover {
+            transform: scale(1.05);
+            background: var(--accent-cyan);
+            color: var(--deep-navy);
+        }
+
+        @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+    <div class="glow" style="top: 0; left: 0;"></div>
+    <div class="glow" style="bottom: 0; right: 0; background: var(--accent-cyan);"></div>
+
+    <nav>
+        <div class="logo">AROMAGUARD</div>
+        <a href="https://rally-femur-99658059.figma.site" class="btn-figma" style="margin-top:0; padding: 10px 20px; font-size: 0.9rem;">Live Prototype</a>
+    </nav>
+
+    <div class="container">
+        <header class="hero">
+            <span class="label">Case Study: Industrial E-Commerce</span>
+            <h1>AromaGuard: Smart Coffee Manufacturing</h1>
+            <p style="color: #ccc; max-width: 700px; margin: auto;">Bridging the gap between gastric health science and real-time inventory automation.</p>
+        </header>
+
+        <section class="glass-card">
+            <div class="grid">
+                <div>
+                    <span class="label">01. The Problem</span>
+                    <h2>Solving "Ghost Stock" & Acid Sensitivity</h2>
+                    <p>Coffee drinkers often face gastric discomfort without knowing why. Simultaneously, manufacturers lose trust when online inventory doesn't match physical warehouse counts.</p>
+                </div>
+                <div>
+                    <img src= "C:\Users\vikra\Pictures\Screenshots\Screenshot 2026-01-02 232614.png" alt="AromaGuard UI Preview" class="ui-preview-img">
+                </div>
+            </div>
+        </section>
+
+        <section class="glass-card">
+            <span class="label">02. The Interface</span>
+            <h2>The Gastric-Sensitivity Quiz</h2>
+            <p>I designed an interface that feels medical yet premium. It uses logic-branching to filter products based on pH levels.</p>
+            
+            <div class="grid">
+                <div class="logic-visual">
+                    <h3>Quiz Logic</h3>
+                    <p>Calculates user sensitivity → Matches with Roasting Profile → Filters Shop Catalog.</p>
+                </div>
+                <div class="logic-visual">
+                    <h3>Visual Style</h3>
+                    <p>Clean typography, high-contrast imagery, and glassy interactive elements.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="glass-card">
+            <span class="label">03. Systems Architect</span>
+            <h2>Masked Inventory Logic</h2>
+            <p>To prevent out-of-stock errors, the system triggers a "Restocking Soon" state before the physical count hits zero.</p>
+            
+            <div class="grid">
+                <div>
+                    <h3>Manufacturer Dashboard</h3>
+                    <p>A private UI for production teams to monitor batch dates and warehouse levels in real-time.</p>
+                </div>
+                <div>
+                    <h3>Dynamic States</h3>
+                    <p>Automated "Notify Me" buttons replace the "Buy" button when stock is low, capturing leads instead of losing customers.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer style="text-align: center; padding-bottom: 80px;">
+            <p style="opacity: 0.5; margin-bottom: 20px;">Want to see the full interaction model?</p>
+            <a href="https://rally-femur-99658059.figma.site" class="btn-figma">Open Figma Prototype</a>
+        </footer>
+    </div>
+
+</body>
+</html>
